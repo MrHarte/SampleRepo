@@ -1,2 +1,2 @@
 # SampleRepo
-There is not content here. Sorry.
+There is now content here. You're welcome.
